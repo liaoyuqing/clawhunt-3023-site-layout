@@ -1,0 +1,14 @@
+﻿
+ RUN  v3.2.7 E:/AI接单/Clawhunt-4/delivery/work/3023/repo
+
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > takes the copyright year from the clock (fake clock 2035) 36ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > follows the clock across a year boundary (fake clock 2036) 5ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > renders site navigation, privacy link and filing slots 74ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > keeps the filing slots present when the numbers are not configured 5ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > shows no phone number or email address 8ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  18:48:43
+   Duration  5.77s (transform 81ms, setup 320ms, collect 67ms, tests 129ms, environment 801ms, prepare 176ms)
+

@@ -1,0 +1,49 @@
+﻿
+> clawhunt-3023-site-layout@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 47 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.33 kB
+dist/assets/index-AZM5FvTC.css   12.47 kB │ gzip:  2.46 kB
+dist/assets/index-BlyJrnOO.js   231.51 kB │ gzip: 72.63 kB
+✓ built in 492ms
+node : (node:31392) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to se
+curity vulnerabilities, as the arguments are not escaped, only concatenated.
+At line:21 char:1
++ node scripts/token-swap-shots.mjs 2>&1 | Out-File -FilePath 'docs\che ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:31392) [D...y concatenated.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+> clawhunt-3023-site-layout@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 47 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.33 kB
+dist/assets/index-CGBEq09g.css   12.47 kB │ gzip:  2.46 kB
+dist/assets/index-CAT0MUk6.js   231.51 kB │ gzip: 72.63 kB
+✓ built in 513ms
+
+> clawhunt-3023-site-layout@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 47 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.33 kB
+dist/assets/index-AZM5FvTC.css   12.47 kB │ gzip:  2.46 kB
+dist/assets/index-BlyJrnOO.js   231.51 kB │ gzip: 72.63 kB
+✓ built in 446ms
+AC3 检查 17 项，失败 0 项；#3f3f46 -> #1f5eff

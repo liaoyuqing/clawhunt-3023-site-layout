@@ -1,0 +1,56 @@
+﻿# npm run build-storybook
+
+> clawhunt-3023-site-layout@1.0.0 build-storybook
+> storybook build -o storybook-static
+
+storybook v9.1.21
+
+info => Cleaning outputDir: storybook-static
+info => Loading presets
+info => Building manager..
+info => Building preview..
+vite v7.3.8 building client environment for production...
+transforming...
+node.exe : (node:31372) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead t
+o security vulnerabilities, as the arguments are not escaped, only concatenated.
+At line:1 char:1
++ & "E:\node-v26/node.exe" "E:\node-v26/node_modules/npm/bin/npm-cli.js ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:31372) [D...y concatenated.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✓ 83 modules transformed.
+rendering chunks...
+computing gzip size...
+storybook-static/iframe.html                                 18.11 kB │ gzip:   5.10 kB
+storybook-static/assets/iframe-DHDVfaYC.css                   1.04 kB │ gzip:   0.52 kB
+storybook-static/assets/Card-DmzMjuRm.css                     1.14 kB │ gzip:   0.45 kB
+storybook-static/assets/Tag-4GJTg734.css                      1.16 kB │ gzip:   0.43 kB
+storybook-static/assets/SectionTitle-BvcGFyRL.css             1.16 kB │ gzip:   0.40 kB
+storybook-static/assets/Button-BftvF_W3.css                   1.68 kB │ gzip:   0.59 kB
+storybook-static/assets/SiteFooter-COo74Rgt.css               1.93 kB │ gzip:   0.62 kB
+storybook-static/assets/SiteHeader-DHVzNP9Y.css               3.29 kB │ gzip:   0.91 kB
+storybook-static/assets/site-CcZ13mbd.js                      0.40 kB │ gzip:   0.28 kB
+storybook-static/assets/jsx-runtime-u17CrQMm.js               0.48 kB │ gzip:   0.31 kB
+storybook-static/assets/Tag-Ou3h2BUw.js                       0.48 kB │ gzip:   0.33 kB
+storybook-static/assets/Button-CFASNL7G.js                    0.57 kB │ gzip:   0.35 kB
+storybook-static/assets/preload-helper-PPVm8Dsz.js            1.23 kB │ gzip:   0.71 kB
+storybook-static/assets/Tag.stories-XYBfEy3v.js               1.43 kB │ gzip:   0.54 kB
+storybook-static/assets/Button.stories-CDJjRyhC.js            1.48 kB │ gzip:   0.56 kB
+storybook-static/assets/SectionTitle.stories-B5VMBGAv.js      2.03 kB │ gzip:   0.92 kB
+storybook-static/assets/SiteFooter.stories-CTLcmDkX.js        2.34 kB │ gzip:   1.03 kB
+storybook-static/assets/Card.stories-DuxazX9m.js              2.53 kB │ gzip:   1.03 kB
+storybook-static/assets/SiteHeader.stories-DGym89ct.js        3.85 kB │ gzip:   1.60 kB
+storybook-static/vite-inject-mocker-entry.js                 28.30 kB │ gzip:   9.84 kB
+storybook-static/assets/react-18-D1-vfELq.js                213.72 kB │ gzip:  66.50 kB
+storybook-static/assets/iframe-BFGGuYTl.js                1,232.31 kB │ gzip: 341.09 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-m
+anualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.81s
+info => Output directory: E:\AI接单\Clawhunt-4\delivery\work\3023\repo\storybook-static
+EXIT=0

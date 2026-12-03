@@ -1,0 +1,44 @@
+﻿# npm test（vitest run）
+
+ RUN  v3.2.7 E:/AI接单/Clawhunt-4/delivery/work/3023/repo
+
+ ✓ src/lib/currentYear.test.ts > getCopyrightYear > returns the year of the given date 1ms
+ ✓ src/lib/currentYear.test.ts > getCopyrightYear > reads the current year from the system clock under a fake clock 1ms
+ ✓ src/styles/tokens.test.ts > design tokens > declares exactly 12 custom properties 3ms
+ ✓ src/styles/tokens.test.ts > design tokens > covers color, font size, spacing and radius tokens 1ms
+ ✓ src/styles/tokens.test.ts > design tokens > keeps literal colors out of every component stylesheet 4ms
+ ✓ src/styles/tokens.test.ts > design tokens > drives the primary button from the primary color token 1ms
+ ✓ src/styles/tokens.test.ts > design tokens > flags a planted literal color (reverse control for the token rule) 1ms
+ ✓ src/styles/tokens.test.ts > design tokens > declares the primary color exactly once so one edit retints the site 0ms
+ ✓ src/components/Card/Card.test.tsx > Card > renders body, media and footer slots 61ms
+ ✓ src/components/Card/Card.test.tsx > Card > is focusable only when interactive 4ms
+ ✓ src/components/Card/Card.test.tsx > Card > supports the muted tone and a list element 2ms
+ ✓ src/components/SectionTitle/SectionTitle.test.tsx > SectionTitle > renders an h2 by default and h1 when level is 1 61ms
+ ✓ src/components/SectionTitle/SectionTitle.test.tsx > SectionTitle > renders eyebrow, description and action 9ms
+ ✓ src/components/SectionTitle/SectionTitle.test.tsx > SectionTitle > applies the center alignment class 2ms
+ ✓ src/components/Tag/Tag.test.tsx > Tag > renders each tone with its own class 24ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > takes the copyright year from the clock (fake clock 2035) 53ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > follows the clock across a year boundary (fake clock 2036) 7ms
+ ✓ src/components/Button/Button.test.tsx > Button > renders the three variants with distinct classes 137ms
+ ✓ src/components/Button/Button.test.tsx > Button > marks the loading state as busy and blocks interaction 12ms
+ ✓ src/components/Button/Button.test.tsx > Button > does not fire onClick while disabled 61ms
+ ✓ src/components/Tag/Tag.test.tsx > Tag > renders a labelled dismiss button only when onDismiss is provided 96ms
+ ✓ src/components/Tag/Tag.test.tsx > Tag > supports the small size 1ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > renders site navigation, privacy link and filing slots 93ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > keeps the filing slots present when the numbers are not configured 7ms
+ ✓ src/components/SiteFooter/SiteFooter.test.tsx > SiteFooter > shows no phone number or email address 7ms
+ ✓ src/components/Button/Button.test.tsx > Button > fires onClick when enabled and defaults to type=button 46ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > renders the six primary navigation items 150ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > highlights the current page and leaves the others plain 27ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > keeps the inline navigation visible from 992px upwards 7ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > at 375px: the hamburger opens the panel and Escape closes it 74ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > ignores other keys while the panel is open 59ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > closes the panel after a navigation item is chosen on a narrow viewport 96ms
+ ✓ src/components/SiteHeader/SiteHeader.test.tsx > SiteHeader > collapses an open panel when the viewport widens 47ms
+
+ Test Files  8 passed (8)
+      Tests  33 passed (33)
+   Start at  18:47:46
+   Duration  5.08s (transform 489ms, setup 1.70s, collect 1.25s, tests 1.16s, environment 4.06s, prepare 945ms)
+
+EXIT=0

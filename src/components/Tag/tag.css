@@ -1,0 +1,57 @@
+.ch-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--space-unit) * 0.5);
+  border-radius: calc(var(--radius-control) * 0.5);
+  border: 1px solid transparent;
+  font-size: calc(var(--font-size-body) * 0.8125);
+  line-height: 1.4;
+  padding: calc(var(--space-unit) * 0.25) calc(var(--space-unit) * 1.25);
+  white-space: nowrap;
+}
+
+.ch-tag--sm {
+  font-size: calc(var(--font-size-body) * 0.75);
+  padding: calc(var(--space-unit) * 0.125) var(--space-unit);
+}
+
+.ch-tag--neutral {
+  background-color: color-mix(in srgb, var(--color-text) 8%, transparent);
+  color: var(--color-text-muted);
+}
+
+.ch-tag--accent {
+  background-color: color-mix(in srgb, var(--color-primary) 12%, transparent);
+  color: var(--color-primary);
+}
+
+.ch-tag--outline {
+  background-color: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.ch-tag__dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.ch-tag__dismiss:hover {
+  background-color: color-mix(in srgb, var(--color-text) 12%, transparent);
+}
+
+.ch-tag__dismiss:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}

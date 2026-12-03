@@ -1,0 +1,87 @@
+.ch-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-unit);
+  font-family: inherit;
+  font-size: var(--font-size-body);
+  line-height: 1.2;
+  font-weight: 500;
+  border-radius: var(--radius-control);
+  border: 1px solid transparent;
+  padding: calc(var(--space-unit) * 1.25) calc(var(--space-unit) * 2.5);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.ch-button--lg {
+  padding: calc(var(--space-unit) * 1.75) calc(var(--space-unit) * 3);
+  font-size: calc(var(--font-size-body) * 1.0625);
+}
+
+.ch-button--block {
+  width: 100%;
+}
+
+/* 三种样式都只引用令牌，组件内不写死颜色 */
+.ch-button--primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.ch-button--primary:hover:not(:disabled) {
+  background-color: var(--color-primary-strong);
+  border-color: var(--color-primary-strong);
+}
+
+.ch-button--secondary {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ch-button--secondary:hover:not(:disabled) {
+  background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+}
+
+.ch-button--ghost {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--color-text);
+}
+
+.ch-button--ghost:hover:not(:disabled) {
+  background-color: color-mix(in srgb, var(--color-text) 8%, transparent);
+}
+
+.ch-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.ch-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.ch-button__spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  animation: ch-button-spin 720ms linear infinite;
+}
+
+@keyframes ch-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ch-button__spinner {
+    animation-duration: 2400ms;
+  }
+}

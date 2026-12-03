@@ -1,0 +1,37 @@
+# AC1 Storybook 组件状态截图清单
+# 运行时间：2026-12-03T10:48:28.460Z
+# 生成方式：node scripts/shots.mjs（先 npm run build-storybook）
+# 组件数：6，状态数：22
+# 字段：AC | 项 | 期望 | 实测 | 结果 | 证据
+
+AC1 | Button / Disabled | 截图存在且大于 1000 字节 | ac1-01-components-button--disabled.png 7290 字节 1280x900 | PASS | docs/evidence/ac1-01-components-button--disabled.png
+AC1 | Button / Ghost | 截图存在且大于 1000 字节 | ac1-02-components-button--ghost.png 7337 字节 1280x900 | PASS | docs/evidence/ac1-02-components-button--ghost.png
+AC1 | Button / Loading | 截图存在且大于 1000 字节 | ac1-03-components-button--loading.png 7650 字节 1280x900 | PASS | docs/evidence/ac1-03-components-button--loading.png
+AC1 | Button / Primary | 截图存在且大于 1000 字节 | ac1-04-components-button--primary.png 7553 字节 1280x900 | PASS | docs/evidence/ac1-04-components-button--primary.png
+AC1 | Button / Secondary | 截图存在且大于 1000 字节 | ac1-05-components-button--secondary.png 8357 字节 1280x900 | PASS | docs/evidence/ac1-05-components-button--secondary.png
+AC1 | Card / Default | 截图存在且大于 1000 字节 | ac1-06-components-card--default.png 11977 字节 1280x900 | PASS | docs/evidence/ac1-06-components-card--default.png
+AC1 | Card / Interactive | 截图存在且大于 1000 字节 | ac1-07-components-card--interactive.png 12661 字节 1280x900 | PASS | docs/evidence/ac1-07-components-card--interactive.png
+AC1 | Card / With Media | 截图存在且大于 1000 字节 | ac1-08-components-card--with-media.png 13224 字节 1280x900 | PASS | docs/evidence/ac1-08-components-card--with-media.png
+AC1 | SectionTitle / Centered | 截图存在且大于 1000 字节 | ac1-09-components-sectiontitle--centered.png 19028 字节 1280x900 | PASS | docs/evidence/ac1-09-components-sectiontitle--centered.png
+AC1 | SectionTitle / Default | 截图存在且大于 1000 字节 | ac1-10-components-sectiontitle--default.png 20157 字节 1280x900 | PASS | docs/evidence/ac1-10-components-sectiontitle--default.png
+AC1 | SectionTitle / Level One | 截图存在且大于 1000 字节 | ac1-11-components-sectiontitle--level-one.png 27829 字节 1280x900 | PASS | docs/evidence/ac1-11-components-sectiontitle--level-one.png
+AC1 | SectionTitle / With Action | 截图存在且大于 1000 字节 | ac1-12-components-sectiontitle--with-action.png 21826 字节 1280x900 | PASS | docs/evidence/ac1-12-components-sectiontitle--with-action.png
+AC1 | SiteFooter / Default | 截图存在且大于 1000 字节 | ac1-13-components-sitefooter--default.png 28054 字节 1280x900 | PASS | docs/evidence/ac1-13-components-sitefooter--default.png
+AC1 | SiteFooter / With Filing | 截图存在且大于 1000 字节 | ac1-14-components-sitefooter--with-filing.png 31165 字节 1280x900 | PASS | docs/evidence/ac1-14-components-sitefooter--with-filing.png
+AC1 | SiteHeader / Desktop Active | 截图存在且大于 1000 字节 | ac1-15-components-siteheader--desktop-active.png 15456 字节 1280x900 | PASS | docs/evidence/ac1-15-components-siteheader--desktop-active.png
+AC1 | SiteHeader / Mobile Closed | 截图存在且大于 1000 字节 | ac1-16-components-siteheader--mobile-closed.png 6147 字节 375x812 | PASS | docs/evidence/ac1-16-components-siteheader--mobile-closed.png
+AC1 | SiteHeader / Mobile Open | 截图存在且大于 1000 字节 | ac1-17-components-siteheader--mobile-open.png 15174 字节 375x812 | PASS | docs/evidence/ac1-17-components-siteheader--mobile-open.png
+AC1 | Tag / Accent | 截图存在且大于 1000 字节 | ac1-18-components-tag--accent.png 6210 字节 1280x900 | PASS | docs/evidence/ac1-18-components-tag--accent.png
+AC1 | Tag / Dismissible | 截图存在且大于 1000 字节 | ac1-19-components-tag--dismissible.png 6602 字节 1280x900 | PASS | docs/evidence/ac1-19-components-tag--dismissible.png
+AC1 | Tag / Neutral | 截图存在且大于 1000 字节 | ac1-20-components-tag--neutral.png 6409 字节 1280x900 | PASS | docs/evidence/ac1-20-components-tag--neutral.png
+AC1 | Tag / Outline | 截图存在且大于 1000 字节 | ac1-21-components-tag--outline.png 6514 字节 1280x900 | PASS | docs/evidence/ac1-21-components-tag--outline.png
+AC1 | Tag / Small | 截图存在且大于 1000 字节 | ac1-22-components-tag--small.png 6059 字节 1280x900 | PASS | docs/evidence/ac1-22-components-tag--small.png
+AC1 | Button 状态数 | >= 2 | 5 | PASS | storybook-static/index.json
+AC1 | Card 状态数 | >= 2 | 3 | PASS | storybook-static/index.json
+AC1 | SectionTitle 状态数 | >= 2 | 4 | PASS | storybook-static/index.json
+AC1 | SiteFooter 状态数 | >= 2 | 2 | PASS | storybook-static/index.json
+AC1 | SiteHeader 状态数 | >= 2 | 3 | PASS | storybook-static/index.json
+AC1 | Tag 状态数 | >= 2 | 5 | PASS | storybook-static/index.json
+AC1 | 反向对照：模拟单个组件仅 1 个状态 | FAIL | FAIL | PASS | scripts/shots.mjs auditStoryGroups
+
+汇总：状态 22 个，组件 6 个，失败 0 项，结果 PASS

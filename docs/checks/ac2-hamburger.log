@@ -1,0 +1,19 @@
+# AC2 375px 汉堡菜单开合与 Esc 关闭（真实浏览器实测）
+# 运行时间：2026-12-03T10:48:32.351Z
+# 浏览器：156.0.4314.42
+# 页面：storybook-static/iframe.html?id=components-siteheader--mobile-closed
+# 字段：AC | 项 | 期望 | 实测 | 结果 | 证据
+
+AC2 | 375px 初始 aria-expanded | false | false | PASS | docs/evidence/ac2-01-closed-375.png
+AC2 | 375px 初始面板不可见 | hidden |  | PASS | docs/evidence/ac2-01-closed-375.png
+AC2 | 375px 汉堡按钮可见 | visible | true | PASS | docs/evidence/ac2-01-closed-375.png
+AC2 | 点击汉堡后 aria-expanded | true | true | PASS | docs/evidence/ac2-02-open-375.png
+AC2 | 展开后菜单面板高度 | > 0 | 353.125 | PASS | docs/evidence/ac2-02-open-375.png
+AC2 | 展开后可见导航项数 | 6 | 6 | PASS | docs/evidence/ac2-02-open-375.png
+AC2 | 按 Esc 后 aria-expanded | false | false | PASS | docs/evidence/ac2-03-escaped-375.png
+AC2 | 按 Esc 后面板不可见 | hidden |  | PASS | docs/evidence/ac2-03-escaped-375.png
+AC2 | 按 Esc 后焦点回到汉堡按钮 | nav-toggle | nav-toggle | PASS | docs/evidence/ac2-03-escaped-375.png
+AC2 | 1280px 汉堡按钮隐藏 | none | none | PASS | docs/evidence/ac1-15-components-siteheader--desktop-active.png
+AC2 | 1280px 导航常显 | null | null | PASS | docs/evidence/ac1-15-components-siteheader--desktop-active.png
+
+汇总：共 11 项检查，失败 0 项，结果 PASS

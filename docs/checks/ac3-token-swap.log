@@ -1,0 +1,26 @@
+# AC3 修改 tokens.css 的 --color-primary 后 primary 按钮跟随（真实浏览器实测）
+# 运行时间：2026-12-03T10:48:41.273Z
+# 浏览器：156.0.4314.42
+# 改前 --color-primary: #3f3f46（rgb(63, 63, 70)）
+# 改后 --color-primary: #1f5eff（rgb(31, 94, 255)），改完已把文件还原并重新构建
+# 字段：AC | 项 | 期望 | 实测 | 结果 | 证据
+
+AC3 | desktop 主色按钮数量 | >= 4 | 5 | PASS | docs/evidence/ac3-before-desktop.png
+AC3 | desktop 改前 primary 底色 | rgb(63, 63, 70) x5 | rgb(63, 63, 70) x5 | PASS | docs/evidence/ac3-before-desktop.png
+AC3 | desktop 改后 primary 底色 | rgb(31, 94, 255) x5 | rgb(31, 94, 255) x5 | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | desktop 每个 primary 按钮都变色 | x5 全部变化 | 5 个变化 | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | desktop 品牌字标跟随主色 | 变化 | rgb(63, 63, 70) -> rgb(31, 94, 255) | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | desktop 强调标签文字跟随主色 | 变化 | rgb(63, 63, 70) -> rgb(31, 94, 255) | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | desktop ghost 按钮底色不受影响 | 透明 | rgba(0, 0, 0, 0) / rgba(0, 0, 0, 0) | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | desktop 截图字节数 | > 20000 | 171418 / 172653 | PASS | docs/evidence/ac3-after-desktop.png
+AC3 | mobile 主色按钮数量 | >= 4 | 5 | PASS | docs/evidence/ac3-before-mobile.png
+AC3 | mobile 改前 primary 底色 | rgb(63, 63, 70) x5 | rgb(63, 63, 70) x5 | PASS | docs/evidence/ac3-before-mobile.png
+AC3 | mobile 改后 primary 底色 | rgb(31, 94, 255) x5 | rgb(31, 94, 255) x5 | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | mobile 每个 primary 按钮都变色 | x5 全部变化 | 5 个变化 | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | mobile 品牌字标跟随主色 | 变化 | rgb(63, 63, 70) -> rgb(31, 94, 255) | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | mobile 强调标签文字跟随主色 | 变化 | rgb(63, 63, 70) -> rgb(31, 94, 255) | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | mobile ghost 按钮底色不受影响 | 透明 | rgba(0, 0, 0, 0) / rgba(0, 0, 0, 0) | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | mobile 截图字节数 | > 20000 | 152878 / 148584 | PASS | docs/evidence/ac3-after-mobile.png
+AC3 | tokens.css 还原后与改前一致 | 一致 | 一致 | PASS | src/styles/tokens.css
+
+汇总：共 17 项检查，失败 0 项，结果 PASS

@@ -1,0 +1,102 @@
+.ch-footer {
+  margin-top: calc(var(--space-unit) * 8);
+  border-top: 1px solid var(--color-border);
+  background-color: color-mix(in srgb, var(--color-text) 3%, var(--color-surface));
+}
+
+.ch-footer__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: calc(var(--space-unit) * 4);
+  width: 100%;
+  max-width: 1184px;
+  margin: 0 auto;
+  padding: calc(var(--space-unit) * 6) calc(var(--space-unit) * 3) calc(var(--space-unit) * 4);
+}
+
+.ch-footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-unit) * 1.5);
+  align-items: flex-start;
+}
+
+.ch-footer__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: calc(var(--radius-control) * 0.75);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 13px;
+}
+
+.ch-footer__name {
+  font-size: calc(var(--font-size-body) * 1.125);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ch-footer__tagline {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: calc(var(--font-size-body) * 0.875);
+}
+
+.ch-footer__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(var(--space-unit) * 1.5) calc(var(--space-unit) * 3);
+}
+
+.ch-footer__link {
+  color: var(--color-text-muted);
+  font-size: calc(var(--font-size-body) * 0.9375);
+}
+
+.ch-footer__link:hover {
+  color: var(--color-primary);
+}
+
+.ch-footer__link:focus-visible,
+.ch-footer__privacy:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.ch-footer__meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-unit);
+  align-items: flex-start;
+  color: var(--color-text-muted);
+  font-size: calc(var(--font-size-body) * 0.8125);
+}
+
+.ch-footer__privacy {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ch-footer__filing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--space-unit) * 1.5);
+  margin: 0;
+}
+
+.ch-footer__copyright {
+  margin: 0;
+}
+
+@media (max-width: 991.98px) {
+  .ch-footer__inner {
+    grid-template-columns: 1fr;
+    gap: calc(var(--space-unit) * 3);
+    padding: calc(var(--space-unit) * 5) calc(var(--space-unit) * 3);
+  }
+}

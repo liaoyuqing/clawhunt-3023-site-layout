@@ -1,0 +1,15 @@
+﻿# npm run build（vite build）
+
+> clawhunt-3023-site-layout@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 47 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.33 kB
+dist/assets/index-AZM5FvTC.css   12.47 kB │ gzip:  2.46 kB
+dist/assets/index-BlyJrnOO.js   231.51 kB │ gzip: 72.63 kB
+✓ built in 460ms
+EXIT=0

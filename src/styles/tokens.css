@@ -1,0 +1,19 @@
+/*
+ * 设计令牌：全站唯一的颜色、字号、间距、圆角来源。
+ * 共 12 个变量，供 SiteHeader、SiteFooter、Button、Card、SectionTitle、Tag 使用。
+ * 品牌模块（S3-BRAND）令牌未到位前，颜色取灰阶基线值；替换时只改本文件，不改组件。
+ */
+:root {
+  --color-primary: #3f3f46; /* 品牌主色（灰阶基线，替换点） */
+  --color-primary-strong: #27272a; /* 主色按下/悬停态 */
+  --color-on-primary: #ffffff; /* 主色上的文字 */
+  --color-text: #18181b; /* 正文 */
+  --color-text-muted: #52525b; /* 次要文字 */
+  --color-surface: #ffffff; /* 卡片与页头底色 */
+  --color-border: #d4d4d8; /* 描边与分隔线 */
+  --font-size-h1: 40px; /* 一级标题 */
+  --font-size-h2: 28px; /* 二级标题 */
+  --font-size-body: 16px; /* 正文与按钮 */
+  --space-unit: 8px; /* 间距基数，倍数用 calc 派生 */
+  --radius-control: 8px; /* 控件圆角，容器用 calc 派生 */
+}
